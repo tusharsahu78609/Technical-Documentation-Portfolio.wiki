@@ -22,4 +22,4 @@ Here is my text.
 
 Welcome to the Technical-Documentation-Portfolio wiki!
 
-[ tusharsahu78609@gmail.com ]( mailto: tusharsahu78609@gmail.com )
+tusharsahu78609@gmail.com
